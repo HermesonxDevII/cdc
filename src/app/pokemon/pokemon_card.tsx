@@ -1784,7 +1784,7 @@ const styles = StyleSheet.create({
     position: "absolute",
     top: 70,
     left: 80,
-    width: 250,
+    width: 270,
     height: 50,
     borderWidth: 3,
     borderColor: "white",
